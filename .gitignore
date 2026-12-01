@@ -1,0 +1,6 @@
+.local/
+**/.local/
+__pycache__/
+.venv/
+slurm/logs/*
+*.html

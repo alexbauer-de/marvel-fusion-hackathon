@@ -1,0 +1,79 @@
+{
+ "generation": 100,
+ "search_rhor": 0.5740504002811683,
+ "rescored_rhor": 0.553011443824204,
+ "completed": true,
+ "ended": "normal program termination",
+ "rhor_time_ns": 17.865000000000002,
+ "convergence": 5.487010465432675,
+ "i_lambda_squared": 3699475540149977.5,
+ "wall_s": 1060.9670597370714,
+ "violations": [],
+ "parameters": {
+  "dt_radius": 0.07346558312167809,
+  "be_thickness": 0.014952266052505625,
+  "w_thickness": 0.00029986201219677156,
+  "duration": 14.481596659003111,
+  "knot_warp": 1.2364464654649536,
+  "log_power_1": -0.25346945339747506,
+  "log_power_2": -1.7002857825178666,
+  "log_power_3": -2.3883253607897506,
+  "log_power_4": -2.4937534615305617,
+  "log_power_5": -0.3282331699526049,
+  "log_power_6": -2.305058401622507,
+  "log_power_7": -1.3599644712990142,
+  "log_power_8": -0.008660001659562155,
+  "log_power_9": -0.035601675374536956,
+  "log_power_10": -0.029249479516463506
+ },
+ "design": {
+  "case": "1053nm",
+  "dt_radius_cm": 0.07346558312167809,
+  "dt_density": 0.25,
+  "ablators": [
+   {
+    "material": "W",
+    "thickness_cm": 0.00029986201219677156,
+    "density": 19.25
+   },
+   {
+    "material": "Be",
+    "thickness_cm": 0.014952266052505625,
+    "density": 1.85
+   }
+  ],
+  "pulse": {
+   "times_ns": [
+    0.0,
+    0.746776,
+    1.759534,
+    2.904859,
+    4.145769,
+    5.462974,
+    6.844355,
+    8.281493,
+    9.768156,
+    11.299518,
+    12.871721,
+    14.481597
+   ],
+   "powers_tw": [
+    0.0,
+    211.57963018237675,
+    7.562363079012991,
+    1.5510219583222713,
+    1.2167177550190833,
+    178.11895443535252,
+    1.878818835753116,
+    16.55689275823801,
+    330.0,
+    330.0,
+    330.0,
+    0.0
+   ]
+  }
+ },
+ "input": "/home/alexbauer/e-design-search/free-be-w-1053nm-picket/rescores/gen0100/fort.12",
+ "origin": "search free-be-w-1053nm-picket, generation 100",
+ "check": "inside the brief"
+}

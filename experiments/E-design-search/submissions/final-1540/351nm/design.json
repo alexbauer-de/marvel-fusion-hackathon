@@ -1,0 +1,105 @@
+{
+ "label": "gradient-351nm-1-wd",
+ "family": "free-be-w",
+ "case": "351nm",
+ "start": "free-be-w-351nm-picket@180",
+ "start_rescored_rhor": 1.0158,
+ "polish_rhor": 1.0420372790967638,
+ "parameters": {
+  "dt_radius": 0.06538318939119202,
+  "be_thickness": 0.0039515487608085265,
+  "w_thickness": 0.0003000000000000001,
+  "duration": 14.5,
+  "knot_warp": 0.6336658804543078,
+  "log_power_1": -1.9436530018392997,
+  "log_power_2": -2.5,
+  "log_power_3": -2.2008805251909687,
+  "log_power_4": -2.0019286166271035,
+  "log_power_5": -1.646670707817154,
+  "log_power_6": -1.3082287136709887,
+  "log_power_7": -0.856952241010966,
+  "log_power_8": -0.020506713191439818,
+  "log_power_9": -0.028259144512256196,
+  "log_power_10": -0.03015063543954266
+ },
+ "unit": [
+  0.514436105976688,
+  0.6590146310893227,
+  1.0,
+  1.0,
+  0.19472156704525648,
+  0.22253879926428013,
+  0.0,
+  0.11964778992361254,
+  0.1992285533491586,
+  0.34133171687313835,
+  0.4767085145316045,
+  0.6572191035956136,
+  0.991797314723424,
+  0.9886963421950975,
+  0.987939745824183
+ ],
+ "search": "free-be-w-351nm-picket",
+ "search_rhor": 1.0420372790967638,
+ "rescored_rhor": 1.0420372790967638,
+ "method": "gradient",
+ "run": "rescue-gradient-351nm-1-wd",
+ "slot": "351nm-1",
+ "completed": true,
+ "ended": "normal program termination",
+ "rhor_time_ns": 14.019,
+ "i_lambda_squared": 667215942913363.9,
+ "convergence": 7.984367789470138,
+ "violations": [],
+ "wall_s": 416.6952906809747,
+ "design": {
+  "case": "351nm",
+  "dt_radius_cm": 0.06538318939119202,
+  "dt_density": 0.25,
+  "ablators": [
+   {
+    "material": "W",
+    "thickness_cm": 0.0003000000000000001,
+    "density": 19.25
+   },
+   {
+    "material": "Be",
+    "thickness_cm": 0.0039515487608085265,
+    "density": 1.85
+   }
+  ],
+  "pulse": {
+   "times_ns": [
+    0.0,
+    3.173021,
+    4.92295,
+    6.365147,
+    7.637969,
+    8.79805,
+    9.875541,
+    10.888869,
+    11.850326,
+    12.768618,
+    13.650195,
+    14.5
+   ],
+   "powers_tw": [
+    0.0,
+    4.5596515249698,
+    1.2664401031689487,
+    2.5217621924719347,
+    3.9870899889958,
+    9.03470437690566,
+    19.694997988809998,
+    55.67143468318508,
+    330.0,
+    330.0,
+    330.0,
+    0.0
+   ]
+  }
+ },
+ "input": "/home/alexbauer/e-design-search/polish/351nm/inputs/rescue-gradient-351nm-1-wd/fort.12",
+ "origin": "polish 351nm/polished.json: free-be-w-351nm-picket",
+ "check": "inside the brief"
+}

@@ -1,0 +1,12 @@
+gradient 351nm-1
+pattern 351nm-1
+gradient 527nm-1
+pattern 527nm-1
+gradient 1053nm-1
+pattern 1053nm-1
+gradient 351nm-2
+pattern 351nm-2
+gradient 527nm-2
+pattern 527nm-2
+gradient 1053nm-2
+pattern 1053nm-2

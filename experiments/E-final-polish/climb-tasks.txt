@@ -1,0 +1,6 @@
+climb 351nm-1
+climb 527nm-1
+climb 1053nm-1
+climb 351nm-2
+climb 527nm-2
+climb 1053nm-2
